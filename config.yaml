@@ -1,0 +1,29 @@
+data_root: data
+cache_file: data/cache_64.npz
+img_size: 64
+num_classes: 43
+
+# Track-aware 5-fold split of the official training pool (fold 0 = validation)
+n_folds: 5
+split_seed: 42
+fold_file: results/folds.json
+
+# Training (shared by every run)
+epochs: 12
+batch_size: 64
+lr: 0.0001
+weight_decay: 0.0001
+num_workers: 2
+
+# Augmentation
+p_base: 0.50        # rotation and brightness/contrast probability (E1, and non-targeted classes in E3)
+p_target: 0.75      # rotation and brightness/contrast probability for targeted classes (E3)
+p_secondary: 0.30   # blur and perspective probability, same for every class and regime
+top_k: 10           # number of classes CGDA targets
+shrink_k: 60        # small-class adjustment strength (in images, about two tracks)
+
+# Runs
+oof_seed: 42
+seeds: [42, 123, 2026, 7, 99]
+experiments: [E0, E1, E2, E3]
+results_dir: results
