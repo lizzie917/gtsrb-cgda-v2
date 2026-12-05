@@ -1,0 +1,406 @@
+{
+  "seeds": [
+    7,
+    42,
+    99,
+    123,
+    2026
+  ],
+  "targeted_classes": [
+    42,
+    0,
+    41,
+    19,
+    34,
+    30,
+    40,
+    16,
+    37,
+    32
+  ],
+  "hardest5_oof": [
+    0,
+    42,
+    19,
+    34,
+    16
+  ],
+  "table": {
+    "E0": {
+      "Test accuracy": [
+        93.84006334125098,
+        0.3098020197389282
+      ],
+      "Test macro-F1": [
+        89.25122528803713,
+        0.6043185914518295
+      ],
+      "Test macro-recall": [
+        88.73962904900216,
+        0.6936698266724954
+      ],
+      "Recall, 10 targeted classes": [
+        79.97666666666666,
+        1.5426368318764239
+      ],
+      "Recall, 5 hardest classes": [
+        78.28222222222223,
+        5.590355451496263
+      ]
+    },
+    "E1": {
+      "Test accuracy": [
+        96.40221694378462,
+        0.23737128526433185
+      ],
+      "Test macro-F1": [
+        93.58325494061259,
+        0.6888652096242561
+      ],
+      "Test macro-recall": [
+        93.86054490223853,
+        0.7326862361790312
+      ],
+      "Recall, 10 targeted classes": [
+        90.44666666666666,
+        2.4670814215872072
+      ],
+      "Recall, 5 hardest classes": [
+        95.43555555555555,
+        2.400480918894238
+      ]
+    },
+    "E2": {
+      "Test accuracy": [
+        96.21377672209026,
+        0.2925464209382012
+      ],
+      "Test macro-F1": [
+        93.55942529094628,
+        0.7998843209488358
+      ],
+      "Test macro-recall": [
+        93.8244593776444,
+        0.9272786115577585
+      ],
+      "Recall, 10 targeted classes": [
+        89.74222222222222,
+        1.7012912670406106
+      ],
+      "Recall, 5 hardest classes": [
+        93.72,
+        2.355469075980672
+      ]
+    },
+    "E3": {
+      "Test accuracy": [
+        96.32937450514649,
+        0.3628585122804247
+      ],
+      "Test macro-F1": [
+        93.51120902858746,
+        0.8110141526305655
+      ],
+      "Test macro-recall": [
+        93.70554116931267,
+        1.059831704635296
+      ],
+      "Recall, 10 targeted classes": [
+        90.27333333333334,
+        2.6927153673165463
+      ],
+      "Recall, 5 hardest classes": [
+        95.35111111111112,
+        1.5168518405476668
+      ]
+    }
+  },
+  "paired": [
+    {
+      "b": "E3",
+      "a": "E2",
+      "type": "secondary",
+      "metric": "Test accuracy",
+      "mean_diff": 0.11559778305621649,
+      "b_wins": 3,
+      "p": 0.47690251991603305
+    },
+    {
+      "b": "E3",
+      "a": "E2",
+      "type": "primary",
+      "metric": "Test macro-F1",
+      "mean_diff": -0.048216262358815244,
+      "b_wins": 2,
+      "p": 0.8562547563690246
+    },
+    {
+      "b": "E3",
+      "a": "E2",
+      "type": "secondary",
+      "metric": "Test macro-recall",
+      "mean_diff": -0.11891820833174052,
+      "b_wins": 2,
+      "p": 0.6861089362437066
+    },
+    {
+      "b": "E3",
+      "a": "E2",
+      "type": "primary",
+      "metric": "Recall, 10 targeted classes",
+      "mean_diff": 0.5311111111111131,
+      "b_wins": 2,
+      "p": 0.4337679895909519
+    },
+    {
+      "b": "E3",
+      "a": "E2",
+      "type": "secondary",
+      "metric": "Recall, 5 hardest classes",
+      "mean_diff": 1.631111111111116,
+      "b_wins": 4,
+      "p": 0.14599957195116253
+    },
+    {
+      "b": "E3",
+      "a": "E1",
+      "type": "secondary",
+      "metric": "Test accuracy",
+      "mean_diff": -0.07284243863816187,
+      "b_wins": 2,
+      "p": 0.4082200317960384
+    },
+    {
+      "b": "E3",
+      "a": "E1",
+      "type": "secondary",
+      "metric": "Test macro-F1",
+      "mean_diff": -0.07204591202511494,
+      "b_wins": 1,
+      "p": 0.7358101203507679
+    },
+    {
+      "b": "E3",
+      "a": "E1",
+      "type": "secondary",
+      "metric": "Test macro-recall",
+      "mean_diff": -0.15500373292586572,
+      "b_wins": 1,
+      "p": 0.45232341158416883
+    },
+    {
+      "b": "E3",
+      "a": "E1",
+      "type": "secondary",
+      "metric": "Recall, 10 targeted classes",
+      "mean_diff": -0.17333333333332632,
+      "b_wins": 2,
+      "p": 0.80378871042008
+    },
+    {
+      "b": "E3",
+      "a": "E1",
+      "type": "secondary",
+      "metric": "Recall, 5 hardest classes",
+      "mean_diff": -0.08444444444444343,
+      "b_wins": 3,
+      "p": 0.8882171040399389
+    },
+    {
+      "b": "E2",
+      "a": "E1",
+      "type": "secondary",
+      "metric": "Test accuracy",
+      "mean_diff": -0.18844022169437835,
+      "b_wins": 1,
+      "p": 0.09256231763942456
+    },
+    {
+      "b": "E2",
+      "a": "E1",
+      "type": "secondary",
+      "metric": "Test macro-F1",
+      "mean_diff": -0.0238296496662997,
+      "b_wins": 3,
+      "p": 0.8855475303095098
+    },
+    {
+      "b": "E2",
+      "a": "E1",
+      "type": "secondary",
+      "metric": "Test macro-recall",
+      "mean_diff": -0.036085524594125215,
+      "b_wins": 2,
+      "p": 0.8646523072728202
+    },
+    {
+      "b": "E2",
+      "a": "E1",
+      "type": "secondary",
+      "metric": "Recall, 10 targeted classes",
+      "mean_diff": -0.7044444444444394,
+      "b_wins": 1,
+      "p": 0.40402122565755255
+    },
+    {
+      "b": "E2",
+      "a": "E1",
+      "type": "secondary",
+      "metric": "Recall, 5 hardest classes",
+      "mean_diff": -1.7155555555555595,
+      "b_wins": 2,
+      "p": 0.20735546318160214
+    },
+    {
+      "b": "E1",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Test accuracy",
+      "mean_diff": 2.562153602533647,
+      "b_wins": 5,
+      "p": 0.00018625270943738317
+    },
+    {
+      "b": "E1",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Test macro-F1",
+      "mean_diff": 4.332029652575446,
+      "b_wins": 5,
+      "p": 0.0003329863007533599
+    },
+    {
+      "b": "E1",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Test macro-recall",
+      "mean_diff": 5.12091585323638,
+      "b_wins": 5,
+      "p": 0.0001743667656812354
+    },
+    {
+      "b": "E1",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Recall, 10 targeted classes",
+      "mean_diff": 10.469999999999994,
+      "b_wins": 5,
+      "p": 0.0005105363987209448
+    },
+    {
+      "b": "E1",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Recall, 5 hardest classes",
+      "mean_diff": 17.15333333333333,
+      "b_wins": 5,
+      "p": 0.0019294187103103555
+    },
+    {
+      "b": "E2",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Test accuracy",
+      "mean_diff": 2.3737133808392685,
+      "b_wins": 5,
+      "p": 0.00023538167101393086
+    },
+    {
+      "b": "E2",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Test macro-F1",
+      "mean_diff": 4.308200002909146,
+      "b_wins": 5,
+      "p": 0.0002299429756959723
+    },
+    {
+      "b": "E2",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Test macro-recall",
+      "mean_diff": 5.084830328642255,
+      "b_wins": 5,
+      "p": 0.00018837384691594428
+    },
+    {
+      "b": "E2",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Recall, 10 targeted classes",
+      "mean_diff": 9.765555555555554,
+      "b_wins": 5,
+      "p": 0.00012147402112039063
+    },
+    {
+      "b": "E2",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Recall, 5 hardest classes",
+      "mean_diff": 15.437777777777772,
+      "b_wins": 5,
+      "p": 0.0006804465847045411
+    },
+    {
+      "b": "E3",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Test accuracy",
+      "mean_diff": 2.489311163895485,
+      "b_wins": 5,
+      "p": 0.0005971556291596416
+    },
+    {
+      "b": "E3",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Test macro-F1",
+      "mean_diff": 4.2599837405503305,
+      "b_wins": 5,
+      "p": 0.00020080027988420793
+    },
+    {
+      "b": "E3",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Test macro-recall",
+      "mean_diff": 4.965912120310515,
+      "b_wins": 5,
+      "p": 0.00029327240630738554
+    },
+    {
+      "b": "E3",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Recall, 10 targeted classes",
+      "mean_diff": 10.296666666666667,
+      "b_wins": 5,
+      "p": 0.00034738385006306854
+    },
+    {
+      "b": "E3",
+      "a": "E0",
+      "type": "secondary",
+      "metric": "Recall, 5 hardest classes",
+      "mean_diff": 17.068888888888885,
+      "b_wins": 5,
+      "p": 0.0013688354189491047
+    }
+  ],
+  "spearman_vs_E1_test": {
+    "out_of_fold": [
+      0.5902741087583077,
+      0.5434913923286017,
+      0.6212859142873156,
+      0.5770160072485654,
+      0.520386590154032
+    ],
+    "single_val_fold": [
+      0.5713763314012463,
+      0.5166031567352628,
+      0.5242576876651308,
+      0.6128146895872517,
+      0.4790873159534143
+    ]
+  }
+}
