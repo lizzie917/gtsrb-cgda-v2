@@ -1,0 +1,31 @@
+Comparison,Metric,Type,Mean difference,Seeds where B higher,p (paired t)
+E3 − E2,Accuracy,secondary,0.12,3/5,0.477
+E3 − E2,Macro-F1,main,-0.05,2/5,0.856
+E3 − E2,Macro-recall,secondary,-0.12,2/5,0.686
+E3 − E2,"Recall, 10 targeted",main,0.53,2/5,0.434
+E3 − E2,"Recall, 5 hardest",secondary,1.63,4/5,0.146
+E3 − E1,Accuracy,secondary,-0.07,2/5,0.408
+E3 − E1,Macro-F1,secondary,-0.07,1/5,0.736
+E3 − E1,Macro-recall,secondary,-0.16,1/5,0.452
+E3 − E1,"Recall, 10 targeted",secondary,-0.17,2/5,0.804
+E3 − E1,"Recall, 5 hardest",secondary,-0.08,3/5,0.888
+E2 − E1,Accuracy,secondary,-0.19,1/5,0.093
+E2 − E1,Macro-F1,secondary,-0.02,3/5,0.886
+E2 − E1,Macro-recall,secondary,-0.04,2/5,0.865
+E2 − E1,"Recall, 10 targeted",secondary,-0.7,1/5,0.404
+E2 − E1,"Recall, 5 hardest",secondary,-1.72,2/5,0.207
+E3 − E0,Accuracy,secondary,2.49,5/5,0.001
+E3 − E0,Macro-F1,secondary,4.26,5/5,0.0
+E3 − E0,Macro-recall,secondary,4.97,5/5,0.0
+E3 − E0,"Recall, 10 targeted",secondary,10.3,5/5,0.0
+E3 − E0,"Recall, 5 hardest",secondary,17.07,5/5,0.001
+E2 − E0,Accuracy,secondary,2.37,5/5,0.0
+E2 − E0,Macro-F1,secondary,4.31,5/5,0.0
+E2 − E0,Macro-recall,secondary,5.08,5/5,0.0
+E2 − E0,"Recall, 10 targeted",secondary,9.77,5/5,0.0
+E2 − E0,"Recall, 5 hardest",secondary,15.44,5/5,0.001
+E1 − E0,Accuracy,secondary,2.56,5/5,0.0
+E1 − E0,Macro-F1,secondary,4.33,5/5,0.0
+E1 − E0,Macro-recall,secondary,5.12,5/5,0.0
+E1 − E0,"Recall, 10 targeted",secondary,10.47,5/5,0.001
+E1 − E0,"Recall, 5 hardest",secondary,17.15,5/5,0.002

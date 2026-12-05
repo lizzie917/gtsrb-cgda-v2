@@ -1,0 +1,21 @@
+Experiment,Rank,Class,Test recall,Out-of-fold recall,In OOF hardest 5,Targeted
+E0,1,Pedestrians,39.3,89.4,False,False
+E0,2,Dangerous curve left,50.0,71.3,True,True
+E0,3,Beware of ice/snow,65.5,85.3,False,True
+E0,4,End of no passing,67.0,85.6,False,True
+E0,5,Double curve,72.2,97.9,False,False
+E1,1,Pedestrians,51.7,89.4,False,False
+E1,2,Beware of ice/snow,69.7,85.3,False,True
+E1,3,End of no passing,74.3,85.6,False,True
+E1,4,Double curve,77.8,97.9,False,False
+E1,5,Roundabout mandatory,86.9,86.2,False,True
+E2,1,Pedestrians,63.0,89.4,False,False
+E2,2,End of no passing,69.7,85.6,False,True
+E2,3,Beware of ice/snow,72.9,85.3,False,True
+E2,4,Double curve,86.9,97.9,False,False
+E2,5,General caution,87.3,99.1,False,False
+E3,1,Pedestrians,48.7,89.4,False,False
+E3,2,Beware of ice/snow,69.2,85.3,False,True
+E3,3,End of no passing,76.3,85.6,False,True
+E3,4,Bumpy road,81.8,100.0,False,False
+E3,5,Roundabout mandatory,85.1,86.2,False,True

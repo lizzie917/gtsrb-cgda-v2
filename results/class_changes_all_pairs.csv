@@ -1,0 +1,259 @@
+Comparison,Class id,Class,Recall A,Recall B,Change
+E1 − E0,0,Speed limit (20km/h),74.3,94.0,19.67
+E1 − E0,1,Speed limit (30km/h),96.2,98.6,2.39
+E1 − E0,2,Speed limit (50km/h),97.4,98.9,1.52
+E1 − E0,3,Speed limit (60km/h),90.4,95.4,4.98
+E1 − E0,4,Speed limit (70km/h),95.2,96.1,0.94
+E1 − E0,5,Speed limit (80km/h),91.0,94.4,3.43
+E1 − E0,6,End of speed limit (80km/h),98.0,99.5,1.47
+E1 − E0,7,Speed limit (100km/h),97.4,98.8,1.42
+E1 − E0,8,Speed limit (120km/h),90.1,95.8,5.69
+E1 − E0,9,No passing,97.5,97.7,0.25
+E1 − E0,10,No passing (>3.5t),99.6,99.7,0.15
+E1 − E0,11,Right-of-way at intersection,96.0,99.2,3.24
+E1 − E0,12,Priority road,99.5,99.7,0.23
+E1 − E0,13,Yield,99.7,99.7,-0.03
+E1 − E0,14,Stop,97.9,98.6,0.74
+E1 − E0,15,No vehicles,99.4,99.5,0.1
+E1 − E0,16,Vehicles >3.5t prohibited,91.5,97.1,5.6
+E1 − E0,17,No entry,96.4,97.9,1.5
+E1 − E0,18,General caution,88.6,89.9,1.28
+E1 − E0,19,Dangerous curve left,50.0,99.0,49.0
+E1 − E0,20,Dangerous curve right,88.2,92.9,4.67
+E1 − E0,21,Double curve,72.2,77.8,5.56
+E1 − E0,22,Bumpy road,81.2,87.5,6.33
+E1 − E0,23,Slippery road,73.2,94.0,20.8
+E1 − E0,24,Road narrows on right,90.4,95.8,5.33
+E1 − E0,25,Road work,98.2,97.8,-0.38
+E1 − E0,26,Traffic signals,92.6,96.3,3.78
+E1 − E0,27,Pedestrians,39.3,51.7,12.33
+E1 − E0,28,Children crossing,88.7,97.5,8.8
+E1 − E0,29,Bicycles crossing,92.7,98.4,5.78
+E1 − E0,30,Beware of ice/snow,65.5,69.7,4.27
+E1 − E0,31,Wild animals crossing,97.6,98.7,1.11
+E1 − E0,32,End of all speed/passing limits,97.7,97.7,0.0
+E1 − E0,33,Turn right ahead,94.8,96.9,2.1
+E1 − E0,34,Turn left ahead,91.8,98.7,6.83
+E1 − E0,35,Ahead only,93.3,95.6,2.31
+E1 − E0,36,Go straight or right,99.3,99.8,0.5
+E1 − E0,37,Go straight or left,96.0,98.7,2.67
+E1 − E0,38,Keep right,97.3,96.5,-0.81
+E1 − E0,39,Keep left,86.9,94.9,8.0
+E1 − E0,40,Roundabout mandatory,82.2,86.9,4.67
+E1 − E0,41,End of no passing,67.0,74.3,7.33
+E1 − E0,42,End of no passing (>3.5t),83.8,88.4,4.67
+E2 − E0,0,Speed limit (20km/h),74.3,89.0,14.67
+E2 − E0,1,Speed limit (30km/h),96.2,97.8,1.56
+E2 − E0,2,Speed limit (50km/h),97.4,98.5,1.17
+E2 − E0,3,Speed limit (60km/h),90.4,94.4,4.0
+E2 − E0,4,Speed limit (70km/h),95.2,96.1,0.97
+E2 − E0,5,Speed limit (80km/h),91.0,94.0,3.05
+E2 − E0,6,End of speed limit (80km/h),98.0,99.9,1.87
+E2 − E0,7,Speed limit (100km/h),97.4,99.0,1.6
+E2 − E0,8,Speed limit (120km/h),90.1,96.1,6.0
+E2 − E0,9,No passing,97.5,97.7,0.21
+E2 − E0,10,No passing (>3.5t),99.6,99.7,0.15
+E2 − E0,11,Right-of-way at intersection,96.0,99.1,3.1
+E2 − E0,12,Priority road,99.5,99.7,0.17
+E2 − E0,13,Yield,99.7,99.8,0.03
+E2 − E0,14,Stop,97.9,97.9,-0.0
+E2 − E0,15,No vehicles,99.4,99.5,0.1
+E2 − E0,16,Vehicles >3.5t prohibited,91.5,95.6,4.13
+E2 − E0,17,No entry,96.4,97.8,1.33
+E2 − E0,18,General caution,88.6,87.3,-1.28
+E2 − E0,19,Dangerous curve left,50.0,96.0,46.0
+E2 − E0,20,Dangerous curve right,88.2,94.9,6.67
+E2 − E0,21,Double curve,72.2,86.9,14.67
+E2 − E0,22,Bumpy road,81.2,88.5,7.33
+E2 − E0,23,Slippery road,73.2,93.1,19.87
+E2 − E0,24,Road narrows on right,90.4,92.0,1.56
+E2 − E0,25,Road work,98.2,96.5,-1.71
+E2 − E0,26,Traffic signals,92.6,96.1,3.56
+E2 − E0,27,Pedestrians,39.3,63.0,23.67
+E2 − E0,28,Children crossing,88.7,94.0,5.33
+E2 − E0,29,Bicycles crossing,92.7,97.3,4.67
+E2 − E0,30,Beware of ice/snow,65.5,72.9,7.47
+E2 − E0,31,Wild animals crossing,97.6,98.5,0.89
+E2 − E0,32,End of all speed/passing limits,97.7,99.7,2.0
+E2 − E0,33,Turn right ahead,94.8,97.5,2.76
+E2 − E0,34,Turn left ahead,91.8,99.3,7.5
+E2 − E0,35,Ahead only,93.3,95.1,1.79
+E2 − E0,36,Go straight or right,99.3,99.7,0.33
+E2 − E0,37,Go straight or left,96.0,98.3,2.33
+E2 − E0,38,Keep right,97.3,97.6,0.26
+E2 − E0,39,Keep left,86.9,92.2,5.33
+E2 − E0,40,Roundabout mandatory,82.2,88.2,6.0
+E2 − E0,41,End of no passing,67.0,69.7,2.67
+E2 − E0,42,End of no passing (>3.5t),83.8,88.7,4.89
+E3 − E0,0,Speed limit (20km/h),74.3,91.0,16.67
+E3 − E0,1,Speed limit (30km/h),96.2,98.6,2.39
+E3 − E0,2,Speed limit (50km/h),97.4,98.3,0.93
+E3 − E0,3,Speed limit (60km/h),90.4,94.8,4.4
+E3 − E0,4,Speed limit (70km/h),95.2,96.7,1.55
+E3 − E0,5,Speed limit (80km/h),91.0,93.8,2.89
+E3 − E0,6,End of speed limit (80km/h),98.0,99.6,1.6
+E3 − E0,7,Speed limit (100km/h),97.4,99.0,1.64
+E3 − E0,8,Speed limit (120km/h),90.1,96.9,6.84
+E3 − E0,9,No passing,97.5,97.7,0.21
+E3 − E0,10,No passing (>3.5t),99.6,99.8,0.27
+E3 − E0,11,Right-of-way at intersection,96.0,98.9,2.86
+E3 − E0,12,Priority road,99.5,99.7,0.23
+E3 − E0,13,Yield,99.7,99.6,-0.08
+E3 − E0,14,Stop,97.9,98.6,0.74
+E3 − E0,15,No vehicles,99.4,98.7,-0.76
+E3 − E0,16,Vehicles >3.5t prohibited,91.5,96.5,5.07
+E3 − E0,17,No entry,96.4,98.2,1.72
+E3 − E0,18,General caution,88.6,88.4,-0.26
+E3 − E0,19,Dangerous curve left,50.0,99.7,49.67
+E3 − E0,20,Dangerous curve right,88.2,93.1,4.89
+E3 − E0,21,Double curve,72.2,86.0,13.78
+E3 − E0,22,Bumpy road,81.2,81.8,0.67
+E3 − E0,23,Slippery road,73.2,94.5,21.33
+E3 − E0,24,Road narrows on right,90.4,95.8,5.33
+E3 − E0,25,Road work,98.2,98.1,-0.12
+E3 − E0,26,Traffic signals,92.6,96.4,3.89
+E3 − E0,27,Pedestrians,39.3,48.7,9.33
+E3 − E0,28,Children crossing,88.7,96.3,7.6
+E3 − E0,29,Bicycles crossing,92.7,98.9,6.22
+E3 − E0,30,Beware of ice/snow,65.5,69.2,3.73
+E3 − E0,31,Wild animals crossing,97.6,98.1,0.44
+E3 − E0,32,End of all speed/passing limits,97.7,98.7,1.0
+E3 − E0,33,Turn right ahead,94.8,97.8,3.05
+E3 − E0,34,Turn left ahead,91.8,99.3,7.5
+E3 − E0,35,Ahead only,93.3,95.0,1.64
+E3 − E0,36,Go straight or right,99.3,99.7,0.33
+E3 − E0,37,Go straight or left,96.0,96.7,0.67
+E3 − E0,38,Keep right,97.3,97.4,0.12
+E3 − E0,39,Keep left,86.9,91.8,4.89
+E3 − E0,40,Roundabout mandatory,82.2,85.1,2.89
+E3 − E0,41,End of no passing,67.0,76.3,9.33
+E3 − E0,42,End of no passing (>3.5t),83.8,90.2,6.44
+E2 − E1,0,Speed limit (20km/h),94.0,89.0,-5.0
+E2 − E1,1,Speed limit (30km/h),98.6,97.8,-0.83
+E2 − E1,2,Speed limit (50km/h),98.9,98.5,-0.35
+E2 − E1,3,Speed limit (60km/h),95.4,94.4,-0.98
+E2 − E1,4,Speed limit (70km/h),96.1,96.1,0.03
+E2 − E1,5,Speed limit (80km/h),94.4,94.0,-0.38
+E2 − E1,6,End of speed limit (80km/h),99.5,99.9,0.4
+E2 − E1,7,Speed limit (100km/h),98.8,99.0,0.18
+E2 − E1,8,Speed limit (120km/h),95.8,96.1,0.31
+E2 − E1,9,No passing,97.7,97.7,-0.04
+E2 − E1,10,No passing (>3.5t),99.7,99.7,-0.0
+E2 − E1,11,Right-of-way at intersection,99.2,99.1,-0.14
+E2 − E1,12,Priority road,99.7,99.7,-0.06
+E2 − E1,13,Yield,99.7,99.8,0.06
+E2 − E1,14,Stop,98.6,97.9,-0.74
+E2 − E1,15,No vehicles,99.5,99.5,0.0
+E2 − E1,16,Vehicles >3.5t prohibited,97.1,95.6,-1.47
+E2 − E1,17,No entry,97.9,97.8,-0.17
+E2 − E1,18,General caution,89.9,87.3,-2.56
+E2 − E1,19,Dangerous curve left,99.0,96.0,-3.0
+E2 − E1,20,Dangerous curve right,92.9,94.9,2.0
+E2 − E1,21,Double curve,77.8,86.9,9.11
+E2 − E1,22,Bumpy road,87.5,88.5,1.0
+E2 − E1,23,Slippery road,94.0,93.1,-0.93
+E2 − E1,24,Road narrows on right,95.8,92.0,-3.78
+E2 − E1,25,Road work,97.8,96.5,-1.33
+E2 − E1,26,Traffic signals,96.3,96.1,-0.22
+E2 − E1,27,Pedestrians,51.7,63.0,11.33
+E2 − E1,28,Children crossing,97.5,94.0,-3.47
+E2 − E1,29,Bicycles crossing,98.4,97.3,-1.11
+E2 − E1,30,Beware of ice/snow,69.7,72.9,3.2
+E2 − E1,31,Wild animals crossing,98.7,98.5,-0.22
+E2 − E1,32,End of all speed/passing limits,97.7,99.7,2.0
+E2 − E1,33,Turn right ahead,96.9,97.5,0.67
+E2 − E1,34,Turn left ahead,98.7,99.3,0.67
+E2 − E1,35,Ahead only,95.6,95.1,-0.51
+E2 − E1,36,Go straight or right,99.8,99.7,-0.17
+E2 − E1,37,Go straight or left,98.7,98.3,-0.33
+E2 − E1,38,Keep right,96.5,97.6,1.07
+E2 − E1,39,Keep left,94.9,92.2,-2.67
+E2 − E1,40,Roundabout mandatory,86.9,88.2,1.33
+E2 − E1,41,End of no passing,74.3,69.7,-4.67
+E2 − E1,42,End of no passing (>3.5t),88.4,88.7,0.22
+E3 − E1,0,Speed limit (20km/h),94.0,91.0,-3.0
+E3 − E1,1,Speed limit (30km/h),98.6,98.6,0.0
+E3 − E1,2,Speed limit (50km/h),98.9,98.3,-0.59
+E3 − E1,3,Speed limit (60km/h),95.4,94.8,-0.58
+E3 − E1,4,Speed limit (70km/h),96.1,96.7,0.61
+E3 − E1,5,Speed limit (80km/h),94.4,93.8,-0.54
+E3 − E1,6,End of speed limit (80km/h),99.5,99.6,0.13
+E3 − E1,7,Speed limit (100km/h),98.8,99.0,0.22
+E3 − E1,8,Speed limit (120km/h),95.8,96.9,1.16
+E3 − E1,9,No passing,97.7,97.7,-0.04
+E3 − E1,10,No passing (>3.5t),99.7,99.8,0.12
+E3 − E1,11,Right-of-way at intersection,99.2,98.9,-0.38
+E3 − E1,12,Priority road,99.7,99.7,0.0
+E3 − E1,13,Yield,99.7,99.6,-0.06
+E3 − E1,14,Stop,98.6,98.6,-0.0
+E3 − E1,15,No vehicles,99.5,98.7,-0.86
+E3 − E1,16,Vehicles >3.5t prohibited,97.1,96.5,-0.53
+E3 − E1,17,No entry,97.9,98.2,0.22
+E3 − E1,18,General caution,89.9,88.4,-1.54
+E3 − E1,19,Dangerous curve left,99.0,99.7,0.67
+E3 − E1,20,Dangerous curve right,92.9,93.1,0.22
+E3 − E1,21,Double curve,77.8,86.0,8.22
+E3 − E1,22,Bumpy road,87.5,81.8,-5.67
+E3 − E1,23,Slippery road,94.0,94.5,0.53
+E3 − E1,24,Road narrows on right,95.8,95.8,0.0
+E3 − E1,25,Road work,97.8,98.1,0.25
+E3 − E1,26,Traffic signals,96.3,96.4,0.11
+E3 − E1,27,Pedestrians,51.7,48.7,-3.0
+E3 − E1,28,Children crossing,97.5,96.3,-1.2
+E3 − E1,29,Bicycles crossing,98.4,98.9,0.44
+E3 − E1,30,Beware of ice/snow,69.7,69.2,-0.53
+E3 − E1,31,Wild animals crossing,98.7,98.1,-0.67
+E3 − E1,32,End of all speed/passing limits,97.7,98.7,1.0
+E3 − E1,33,Turn right ahead,96.9,97.8,0.95
+E3 − E1,34,Turn left ahead,98.7,99.3,0.67
+E3 − E1,35,Ahead only,95.6,95.0,-0.67
+E3 − E1,36,Go straight or right,99.8,99.7,-0.17
+E3 − E1,37,Go straight or left,98.7,96.7,-2.0
+E3 − E1,38,Keep right,96.5,97.4,0.93
+E3 − E1,39,Keep left,94.9,91.8,-3.11
+E3 − E1,40,Roundabout mandatory,86.9,85.1,-1.78
+E3 − E1,41,End of no passing,74.3,76.3,2.0
+E3 − E1,42,End of no passing (>3.5t),88.4,90.2,1.78
+E3 − E2,0,Speed limit (20km/h),89.0,91.0,2.0
+E3 − E2,1,Speed limit (30km/h),97.8,98.6,0.83
+E3 − E2,2,Speed limit (50km/h),98.5,98.3,-0.24
+E3 − E2,3,Speed limit (60km/h),94.4,94.8,0.4
+E3 − E2,4,Speed limit (70km/h),96.1,96.7,0.58
+E3 − E2,5,Speed limit (80km/h),94.0,93.8,-0.16
+E3 − E2,6,End of speed limit (80km/h),99.9,99.6,-0.27
+E3 − E2,7,Speed limit (100km/h),99.0,99.0,0.04
+E3 − E2,8,Speed limit (120km/h),96.1,96.9,0.84
+E3 − E2,9,No passing,97.7,97.7,0.0
+E3 − E2,10,No passing (>3.5t),99.7,99.8,0.12
+E3 − E2,11,Right-of-way at intersection,99.1,98.9,-0.24
+E3 − E2,12,Priority road,99.7,99.7,0.06
+E3 − E2,13,Yield,99.8,99.6,-0.11
+E3 − E2,14,Stop,97.9,98.6,0.74
+E3 − E2,15,No vehicles,99.5,98.7,-0.86
+E3 − E2,16,Vehicles >3.5t prohibited,95.6,96.5,0.93
+E3 − E2,17,No entry,97.8,98.2,0.39
+E3 − E2,18,General caution,87.3,88.4,1.03
+E3 − E2,19,Dangerous curve left,96.0,99.7,3.67
+E3 − E2,20,Dangerous curve right,94.9,93.1,-1.78
+E3 − E2,21,Double curve,86.9,86.0,-0.89
+E3 − E2,22,Bumpy road,88.5,81.8,-6.67
+E3 − E2,23,Slippery road,93.1,94.5,1.47
+E3 − E2,24,Road narrows on right,92.0,95.8,3.78
+E3 − E2,25,Road work,96.5,98.1,1.58
+E3 − E2,26,Traffic signals,96.1,96.4,0.33
+E3 − E2,27,Pedestrians,63.0,48.7,-14.33
+E3 − E2,28,Children crossing,94.0,96.3,2.27
+E3 − E2,29,Bicycles crossing,97.3,98.9,1.56
+E3 − E2,30,Beware of ice/snow,72.9,69.2,-3.73
+E3 − E2,31,Wild animals crossing,98.5,98.1,-0.44
+E3 − E2,32,End of all speed/passing limits,99.7,98.7,-1.0
+E3 − E2,33,Turn right ahead,97.5,97.8,0.29
+E3 − E2,34,Turn left ahead,99.3,99.3,-0.0
+E3 − E2,35,Ahead only,95.1,95.0,-0.15
+E3 − E2,36,Go straight or right,99.7,99.7,0.0
+E3 − E2,37,Go straight or left,98.3,96.7,-1.67
+E3 − E2,38,Keep right,97.6,97.4,-0.14
+E3 − E2,39,Keep left,92.2,91.8,-0.44
+E3 − E2,40,Roundabout mandatory,88.2,85.1,-3.11
+E3 − E2,41,End of no passing,69.7,76.3,6.67
+E3 − E2,42,End of no passing (>3.5t),88.7,90.2,1.56

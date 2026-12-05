@@ -1,0 +1,12 @@
+Class,E0,E1,E2,E3,Best augmented
+End of no passing (>3.5t),83.8,88.4,88.7,90.2,E3
+Speed limit (20km/h),74.3,94.0,89.0,91.0,E1
+End of no passing,67.0,74.3,69.7,76.3,E3
+Dangerous curve left,50.0,99.0,96.0,99.7,E3
+Turn left ahead,91.8,98.7,99.3,99.3,E2/E3
+Beware of ice/snow,65.5,69.7,72.9,69.2,E2
+Roundabout mandatory,82.2,86.9,88.2,85.1,E2
+Vehicles >3.5t prohibited,91.5,97.1,95.6,96.5,E1
+Go straight or left,96.0,98.7,98.3,96.7,E1
+End of all speed/passing limits,97.7,97.7,99.7,98.7,E2
+Mean,79.98,90.45,89.74,90.27,

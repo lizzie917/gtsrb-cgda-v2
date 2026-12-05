@@ -1,0 +1,5 @@
+Experiment,Augmentation probability
+E0: No augmentation,None (resizing and normalization only)
+E1: Baseline,50% for every class
+E2: Uniform,51.9% for every class (p = 0.5194)
+E3: CGDA,"75% for 10 targeted classes, 50% for the rest"

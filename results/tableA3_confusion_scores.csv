@@ -1,0 +1,44 @@
+Rank,Class,Images R_c,Out-of-fold recall,Score s_c,Adjusted score,Rank by raw score,Probability
+1,End of no passing (>3.5t),180,60.6,0.359,0.286,1,0.75
+2,Speed limit (20km/h),150,59.3,0.27,0.212,2,0.75
+3,End of no passing,180,85.6,0.222,0.183,3,0.75
+4,Dangerous curve left,150,71.3,0.207,0.167,4,0.75
+5,Turn left ahead,300,80.0,0.13,0.12,5,0.75
+6,Beware of ice/snow,300,85.3,0.12,0.111,6,0.75
+7,Roundabout mandatory,240,86.2,0.117,0.107,7,0.75
+8,Vehicles >3.5t prohibited,300,82.0,0.107,0.1,9,0.75
+9,Go straight or left,150,90.0,0.109,0.097,8,0.75
+10,End of all speed/passing limits,180,86.1,0.096,0.089,10,0.75
+11,Dangerous curve right,240,91.2,0.088,0.083,11,0.5
+12,Slippery road,360,91.7,0.083,0.081,12,0.5
+13,Pedestrians,180,89.4,0.08,0.076,13,0.5
+14,Road narrows on right,180,90.0,0.072,0.07,14,0.5
+15,Bicycles crossing,180,90.6,0.063,0.064,15,0.5
+16,Children crossing,360,95.0,0.062,0.062,16,0.5
+17,Speed limit (80km/h),1260,97.8,0.062,0.062,17,0.5
+18,Right-of-way at intersection,900,93.4,0.056,0.056,18,0.5
+19,Speed limit (30km/h),1500,94.6,0.052,0.052,19,0.5
+20,Speed limit (60km/h),960,92.4,0.051,0.052,20,0.5
+21,Traffic signals,420,94.3,0.048,0.05,21,0.5
+22,Speed limit (50km/h),1500,96.4,0.045,0.045,22,0.5
+23,Double curve,240,97.9,0.029,0.036,26,0.5
+24,Go straight or right,270,97.8,0.029,0.036,25,0.5
+25,Speed limit (120km/h),960,95.7,0.034,0.036,23,0.5
+26,General caution,810,99.1,0.032,0.034,24,0.5
+27,Wild animals crossing,540,99.3,0.025,0.029,28,0.5
+28,Speed limit (100km/h),960,98.3,0.025,0.027,27,0.5
+29,Speed limit (70km/h),1320,98.5,0.024,0.026,29,0.5
+30,Road work,1020,99.4,0.023,0.025,30,0.5
+31,Turn right ahead,480,97.9,0.018,0.023,32,0.5
+32,No passing,990,97.9,0.02,0.022,31,0.5
+33,Keep left,210,99.0,0.01,0.022,36,0.5
+34,No passing (>3.5t),1350,99.5,0.014,0.016,33,0.5
+35,Ahead only,810,99.9,0.012,0.015,34,0.5
+36,End of speed limit (80km/h),300,99.0,0.005,0.015,37,0.5
+37,Bumpy road,270,100.0,0.004,0.015,38,0.5
+38,Keep right,1380,99.9,0.01,0.013,35,0.5
+39,No vehicles,420,99.8,0.001,0.009,41,0.5
+40,Stop,540,100.0,0.0,0.007,43,0.5
+41,No entry,750,99.9,0.001,0.005,42,0.5
+42,Priority road,1410,99.8,0.003,0.005,39,0.5
+43,Yield,1440,99.8,0.003,0.005,40,0.5

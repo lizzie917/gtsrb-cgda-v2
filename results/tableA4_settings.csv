@@ -1,0 +1,14 @@
+Setting,Value
+Network,"ResNet18, ImageNet-1K weights, new 512 -> 43 output layer"
+Input resolution,"64x64, ImageNet normalization"
+Split,"Track-aware StratifiedGroupKFold, 5 folds, seed 42; fold 0 for validation"
+Out-of-fold scoring,"E1 settings, seed 42, one run per held-out fold"
+CGDA,"1 - F1, adjustment k = 60, top 10 classes at 0.75, others at 0.5"
+Blur and perspective,0.3 in all augmented configurations
+Loss,Unweighted cross-entropy
+Optimizer,"AdamW, learning rate 0.0001, weight decay 0.0001"
+Schedule,Cosine decrease to 0 over 12 epochs
+Batch size,64
+Model selection,Last epoch
+Seeds,"7, 42, 99, 123, 2026"
+Time per run (s),"E0: 85, E1: 161, E2: 163, E3: 163"

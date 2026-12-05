@@ -1,0 +1,5 @@
+Transformation,Setting,Probability
+Rotation,±10°,"50%, or 75% for targeted classes"
+Brightness/contrast,±20% each,"50%, or 75% for targeted classes"
+Gaussian blur,"3×3, sigma 0.1 to 1.0",30% for all classes
+Perspective,distortion 0.1,30% for all classes

@@ -1,0 +1,7 @@
+Comparison,Classes improved,Classes worse,"Spearman (recall A, change)",Largest gain,Gain,Largest loss,Loss,Recall A of largest loss
+E1 − E0,39,3,-0.86,Dangerous curve left,49.0,Keep right,-0.81,97.3
+E2 − E0,40,3,-0.83,Dangerous curve left,46.0,Road work,-1.71,98.2
+E3 − E0,39,4,-0.78,Dangerous curve left,49.67,No vehicles,-0.76,99.4
+E2 − E1,17,26,-0.09,Pedestrians,11.33,Speed limit (20km/h),-5.0,94.0
+E3 − E1,21,21,0.06,Double curve,8.22,Bumpy road,-5.67,87.5
+E3 − E2,23,19,-0.12,End of no passing,6.67,Pedestrians,-14.33,63.0
