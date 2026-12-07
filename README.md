@@ -1,120 +1,90 @@
-# Confusion-Guided Data Augmentation (CGDA) for Traffic Sign Classification
+# Confusion-Guided Data Augmentation for Traffic Sign Classification
 
-**MATH 282.1 Final Project** · Atasha Garcia, Lizzie Montemayor, Emrick Panganiban
+MATH 282.1 final project by Atasha Adrienne Garcia, Lizzie Annika Montemayor, and Emrick James Panganiban (Ateneo de Manila University).
 
-## Summary
+## What this project is about
 
-Data augmentation is usually applied with the same strength to every class, even though its effect differs from class to class. This project tests whether giving **more augmentation to the classes a model confuses most** improves traffic sign classification on the German Traffic Sign Recognition Benchmark (GTSRB).
+Most training setups apply data augmentation with the same probability to every class, even though augmentation is known to help some classes more than others. We wanted to know whether a model would do better if the classes it finds hardest were augmented more often. We call this idea Confusion-Guided Data Augmentation, or CGDA, and we tested it on the German Traffic Sign Recognition Benchmark (GTSRB).
 
-We call this approach **Confusion-Guided Data Augmentation (CGDA)**:
-1. A baseline model is trained 5 times, each time predicting one held-out fold, so every training image is predicted once by a model that never saw that physical sign.
-2. Each class is scored by how often it is missed or mistaken for another class (1 − F1), adjusted for classes with few images.
-3. The 10 most confused classes are augmented 75% of the time; all other classes stay at 50%.
+The idea works in three steps. First, we train a baseline model five times, and each time it predicts the one fold of training images it did not see. This way, every training image gets a prediction from a model that never saw that physical sign. Second, we score each class by one minus its F1-score, which goes up when a class is missed and also when other classes are mistaken for it, and we adjust the score slightly for classes with few images. Third, the ten classes with the highest scores get rotated and brightness/contrast-adjusted 75% of the time, while every other class stays at 50%.
 
-We compared four experiments, each with 5 random seeds:
+To check whether the targeting itself matters, we compared four setups, each trained with five seeds (7, 42, 99, 123, and 2026):
 
-| Experiment | Rotation and brightness/contrast probability |
-|---|---|
-| E0: No augmentation | None |
-| E1: Baseline | 50% for every class |
-| E2: Uniform augmentation | 52% for every class (same total amount as E3) |
-| E3: CGDA | 75% for the 10 most confused classes, 50% for the rest |
+- **E0** uses no augmentation at all.
+- **E1** is the usual baseline, with 50% for every class.
+- **E2** uses 52% for every class. This gives the same total amount of augmentation as CGDA, just spread evenly. The number is close to 50% because the ten targeted classes are only about 8% of the training images.
+- **E3** is CGDA.
 
-**Main findings (test set, mean ± SD over 5 seeds):**
+The comparison we cared about most, and fixed before running anything, was E3 against E2. Since they use the same total amount of augmentation, any difference between them comes from *where* it is placed.
 
-| Experiment | Accuracy | Macro-F1 | Recall, 5 hardest classes |
-|---|---|---|---|
-| E0: No augmentation | 93.84 ± 0.31 | 89.25 ± 0.60 | 78.28 ± 5.59 |
-| E1: Baseline | 96.40 ± 0.24 | 93.58 ± 0.69 | 95.44 ± 2.40 |
-| E2: Uniform augmentation | 96.21 ± 0.29 | 93.56 ± 0.80 | 93.72 ± 2.36 |
-| E3: CGDA | 96.33 ± 0.36 | 93.51 ± 0.81 | 95.35 ± 1.52 |
+## What we found
 
-- **Augmentation helps a lot, especially for the hardest classes.** Compared with no augmentation, the baseline improved macro-F1 by 4.3 points and recall on the 5 hardest classes by 17.2 points, in all 5 seeds (p ≤ 0.002).
-- **Targeting the confused classes did not add a measurable benefit.** In the pre-specified comparison, CGDA vs. uniform augmentation changed macro-F1 by −0.05 points (p = 0.86) and recall on the targeted classes by +0.53 points (p = 0.43).
-- **The likely reasons:** the classes that are hardest during training are not the same ones that are hardest on the test set, the targeted classes make up only about 8% of the training images, and results vary noticeably between random seeds.
+Here are the test results (mean ± standard deviation over five seeds):
 
-## Repository contents
+| | Accuracy | Macro-F1 | Recall, 10 targeted classes | Recall, 5 hardest classes |
+|---|---|---|---|---|
+| E0: No augmentation | 93.84 ± 0.31 | 89.25 ± 0.60 | 79.98 ± 1.54 | 78.28 ± 5.59 |
+| E1: Baseline | 96.40 ± 0.24 | 93.58 ± 0.69 | 90.45 ± 2.47 | 95.44 ± 2.40 |
+| E2: Uniform | 96.21 ± 0.29 | 93.56 ± 0.80 | 89.74 ± 1.70 | 93.72 ± 2.36 |
+| E3: CGDA | 96.33 ± 0.36 | 93.51 ± 0.81 | 90.27 ± 2.69 | 95.35 ± 1.52 |
 
-| File | Purpose |
-|---|---|
-| `run.py` | Runs the whole study: out-of-fold class scoring, then E0–E3 × all seeds. Resumable. |
-| `analyze.py` | Builds the summary tables (`results/summary.md`) and figures (`results/figures/`). |
-| `kaggle_run.ipynb` | Ready-to-run Kaggle notebook (smoke test, full study, results). |
-| `config.yaml` | Every setting in one place (epochs, probabilities, seeds, and so on). |
-| `cgda/data.py` | GTSRB download, track-aware 5-fold split, in-memory image cache. |
-| `cgda/augment.py` | Augmentation pipelines and the CGDA probability rule. |
-| `cgda/train.py` | One training run (ResNet18) and its metrics. |
-| `cgda/class_names.py` | Names of the 43 GTSRB classes. |
-| `requirements.txt` | Python packages needed. |
+Augmentation itself helped a lot. Compared with no augmentation, the baseline raised macro-F1 by 4.3 points and recall on the five hardest classes by 17.2 points, and this happened in all five seeds (p ≤ 0.002). It also helped 39 of the 43 classes, and the classes that were hardest without augmentation gained the most. For example, *Dangerous curve left* went from 50% to 99% recall.
 
-## How to reproduce
+Targeting, on the other hand, did not add anything we could measure. Against the matched uniform setup, CGDA changed macro-F1 by −0.05 points (p = 0.86) and recall on its targeted classes by +0.53 points (p = 0.43). It was slightly ahead on the five hardest classes (+1.6 points, in four of five seeds), but that was not significant (p = 0.15), and the plain baseline reached the same level anyway.
 
-### Option A: Kaggle (recommended, free GPU, nothing to install)
+We think there are three main reasons for this. The first is that the classes that are hardest during training are not the same ones that are hardest on the test set. The out-of-fold ranking only had a Spearman correlation of 0.57 with test difficulty, and *Pedestrians*, the hardest test class at about 52% recall, was never targeted. The second is that the targeted classes make up only about 8% of the training images, so the change is small to begin with. The third is that results move around a lot between seeds. Two augmented models trained with the same seed disagree on 350 to 453 test images, which is about as many as each one gets wrong.
 
-1. Sign in at [kaggle.com](https://www.kaggle.com) and verify your phone number. Kaggle requires this for GPU and internet access.
-2. Go to **Create → New Notebook → File → Import Notebook → GitHub** and enter `lizzie917/gtsrb-cgda-v2`. Select `kaggle_run.ipynb`.
-3. In the right-hand **Settings** panel, set **Accelerator: GPU T4** and **Internet: On**.
-4. Run the cells in order:
-   - **Smoke test** (about 3 minutes): 1 epoch on a small subset, only to check that everything works. Its scores are meaningless.
-   - **Full study** (about 60 minutes): 5 out-of-fold scoring runs, then 20 experiment runs.
-   - **Results:** shows the tables and figures.
-   - **Last cell:** packs everything into `results_v2.zip`. Download it from the **Output** panel.
+## What's in the repo
 
-   To run in the background instead, use **Save Version → Save & Run All (Commit)**.
+The main script is `run.py`. It does the out-of-fold class scoring first and then trains all four setups with every seed, and it skips runs that are already finished, so you can restart it if it gets cut off. `analyze.py` writes a quick summary (`results/summary.md`) and two overview charts. `paper_figures_tables.ipynb` makes every figure and table that appears in the paper. `kaggle_run.ipynb` is the notebook we actually used on Kaggle. All the settings (epochs, probabilities, seeds, and so on) are in `config.yaml`.
 
-If the session disconnects, run the "Full study" cell again. Finished runs are skipped automatically.
+The code itself lives in the `cgda/` folder. `data.py` downloads GTSRB, builds the track-aware split, and keeps the resized images in memory. `augment.py` has the augmentation pipelines and the CGDA probability rule. `train.py` handles one training run, and `class_names.py` just lists the 43 sign names.
 
-### Option B: Your own machine (needs an NVIDIA GPU)
+## Running it yourself
+
+The easiest way is Kaggle, since it gives you a free GPU and you don't have to install anything. Sign in and verify your phone number, which Kaggle needs before it turns on GPU and internet access. Then go to **Create → New Notebook → File → Import Notebook → GitHub**, type `lizzie917/gtsrb-cgda-v2`, and pick `kaggle_run.ipynb`. In the settings panel on the right, set the accelerator to **GPU T4** and turn **Internet** on.
+
+After that, run the cells in order. The smoke test only takes about 3 minutes and just checks that everything works, so don't read anything into its scores. The full study takes about an hour (5 scoring runs plus 20 experiment runs). The last cell zips everything into `results_v2.zip`, which you can download from the Output panel. If the session disconnects, just run the full study cell again and it will pick up where it stopped.
+
+If you have your own NVIDIA GPU, you can run it locally instead:
 
 ```bash
 git clone https://github.com/lizzie917/gtsrb-cgda-v2.git
 cd gtsrb-cgda-v2
 pip install -r requirements.txt
 
-python run.py all --quick     # optional smoke test (results_quick/)
-python run.py all             # full study (results/)
-python analyze.py             # tables and figures
+python run.py all --quick     # optional smoke test, saved to results_quick/
+python run.py all             # full study, saved to results/
+python analyze.py             # quick summary tables and charts
 ```
 
-GTSRB (about 280 MB) is downloaded automatically on the first run.
+GTSRB (about 280 MB) downloads automatically the first time. You can also run pieces on their own, such as `python run.py oof` for just the class scoring or `python run.py exp E3 42` for one setup with one seed.
 
-### Running only part of the study
+To get the paper's figures and tables, open `paper_figures_tables.ipynb` (in Jupyter, Colab, or Kaggle) from the repo folder after the results are in, and run all the cells. It only needs the `results/` folder and `config.yaml`.
 
-```bash
-python run.py oof             # only the out-of-fold class scoring
-python run.py exp E3 42       # one experiment (E0, E1, E2 or E3) with one seed
-```
+## Where the results go
 
-## Outputs
+Everything ends up in `results/`. `folds.json` records which of the five folds each training image belongs to. `cgda_probs.json` has the out-of-fold confusion matrix, the class scores, the ten targeted classes, and E2's matched probability. Each run gets its own file in `runs/` with its training history, validation and test scores, and every test prediction.
 
-| Path | Contents |
-|---|---|
-| `results/folds.json` | Fold number (0–4) of each training image |
-| `results/cgda_probs.json` | Out-of-fold confusion matrix, class scores, targeted classes, E2's probability |
-| `results/runs/E*_seed*.json` | One file per run: training history, validation and test metrics, per-image test predictions |
-| `results/summary.md`, `summary.json` | Mean ± SD tables, paired tests, ranking quality |
-| `results/figures/` | `overview.png` and `targeted_recall.png` |
+The `figures/` folder has the charts from the paper plus the same chart for every other comparison. `targeted_recall.png` shows recall on the ten targeted classes for all four setups. The `gain_vs_difficulty_*.png` files show how much each class changed between two setups, and `oof_vs_test_*.png` compares out-of-fold and test recall for the twelve most confused classes. The `tables/` folder has every table as a CSV file, plus `all_tables.md`, which puts them all on one page.
 
-## Method details
+## A few details
 
-- **Data:** GTSRB via `torchvision` (26,640 training images, 12,630 official test images, 43 classes).
-- **Track-aware split:** each physical sign appears as a *track* of about 30 nearly identical frames. Whole tracks are kept together and divided into 5 folds, so the same sign never appears in two folds. Fold 0 is the validation set (21,300 training / 5,340 validation images).
-- **Preprocessing:** images are resized once to 64×64 (bilinear), kept in memory, and normalized with ImageNet statistics.
-- **Augmentation operators:** rotation (±10°), brightness/contrast (±20%), Gaussian blur (3×3, σ 0.1–1.0), and perspective (scale 0.1). CGDA changes only the probability of rotation and brightness/contrast; blur and perspective stay at 30%. No flips, because they change the meaning of directional signs.
-- **Model and training:** ResNet18 pretrained on ImageNet, cross-entropy loss, AdamW (learning rate 1e-4, weight decay 1e-4), batch size 64, cosine schedule over 12 epochs, mixed precision. The model after the last epoch is evaluated.
-- **Seeds:** 7, 42, 99, 123, 2026.
-- **Primary comparison (fixed before running):** E3 vs. E2 on test macro-F1 and on recall of the targeted classes, using paired t-tests across seeds.
+We used the GTSRB version that comes with `torchvision`, which has 26,640 training images and the official 12,630 test images across 43 classes. Each physical sign shows up as a track of about 30 nearly identical frames, so we kept whole tracks together when making the five folds. Otherwise, the same sign could end up in both training and validation. Fold 0 is used for validation (21,300 training and 5,340 validation images).
 
-All settings can be changed in `config.yaml`.
+Images are resized once to 64×64 and normalized with ImageNet statistics. The augmentations are rotation (±10°), brightness and contrast (±20%), Gaussian blur (3×3, σ from 0.1 to 1.0), and perspective (distortion 0.1). CGDA only changes how often rotation and brightness/contrast are applied. Blur and perspective stay at 30% everywhere so the small numbers on speed limit signs stay readable, and we skip flips because they turn *Keep left* into *Keep right*.
 
-## Notes on reproducibility
+The model is a ResNet18 pretrained on ImageNet. It's trained with cross-entropy loss, AdamW (learning rate 1e-4, weight decay 1e-4), a batch size of 64, and a cosine learning rate schedule over 12 epochs with mixed precision, and we evaluate the model from the last epoch. On a Kaggle T4, a run takes about 85 seconds without augmentation and about 160 seconds with it.
 
-- Runs are seeded, but GPU training with mixed precision is not bit-for-bit deterministic, so re-running can change individual results slightly (typically 0.1 to 0.3 points). The differences between seeds (±0.3 to 1.0 points) are much larger than this.
-- On a Kaggle T4, a run takes about 85 seconds without augmentation and about 160 seconds with it.
+One thing to keep in mind is that GPU training with mixed precision is not perfectly repeatable, so rerunning can shift individual numbers by around 0.1 to 0.3 points. That's still much smaller than the differences between seeds.
 
 ## References
 
-1. J. Stallkamp, M. Schlipsing, J. Salmen, and C. Igel, "The German Traffic Sign Recognition Benchmark: A multi-class classification competition," *IJCNN*, 2011.
-2. P. Kirichenko et al., "Understanding the detrimental class-level effects of data augmentation," *NeurIPS*, 2023.
-3. J. Yoo and S. Kang, "Class-adaptive data augmentation for image classification," *IEEE Access*, vol. 11, 2023.
-4. K. He, X. Zhang, S. Ren, and J. Sun, "Deep residual learning for image recognition," *CVPR*, 2016.
+- J. Stallkamp, M. Schlipsing, J. Salmen, and C. Igel, "The German Traffic Sign Recognition Benchmark: A multi-class classification competition," *IJCNN*, 2011.
+- C. Shorten and T. M. Khoshgoftaar, "A survey on image data augmentation for deep learning," *Journal of Big Data*, 2019.
+- R. Balestriero, L. Bottou, and Y. LeCun, "The effects of regularization and data augmentation are class dependent," *NeurIPS*, 2022.
+- P. Kirichenko et al., "Understanding the detrimental class-level effects of data augmentation," *NeurIPS*, 2023.
+- J. Yoo and S. Kang, "Class-adaptive data augmentation for image classification," *IEEE Access*, 2023.
+- K. He, X. Zhang, S. Ren, and J. Sun, "Deep residual learning for image recognition," *CVPR*, 2016.
+
+The full reference list is in the paper.
