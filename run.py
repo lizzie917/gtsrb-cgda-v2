@@ -1,9 +1,7 @@
-"""Runs the full study, or one step of it. Finished runs are skipped, so it can be resumed.
-
+"""
   python run.py all            # out-of-fold scoring, then E0-E3 x all seeds
   python run.py oof            # only the out-of-fold CGDA scoring
   python run.py exp E3 42      # one experiment and seed
-  add --quick for a 1-epoch smoke test on a small subset (writes to results_quick/)
 """
 import json
 import sys
