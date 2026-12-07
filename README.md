@@ -2,7 +2,7 @@
 
 MATH 282.1 final project by Atasha Adrienne Garcia, Lizzie Annika Montemayor, and Emrick James Panganiban (Ateneo de Manila University).
 
-## What this project is about
+## Overview
 
 Most training setups apply data augmentation with the same probability to every class, even though augmentation is known to help some classes more than others. We wanted to know whether a model would do better if the classes it finds hardest were augmented more often. We call this idea Confusion-Guided Data Augmentation, or CGDA, and we tested it on the German Traffic Sign Recognition Benchmark (GTSRB).
 
@@ -17,7 +17,7 @@ To check whether the targeting itself matters, we compared four setups, each tra
 
 The comparison we cared about most, and fixed before running anything, was E3 against E2. Since they use the same total amount of augmentation, any difference between them comes from *where* it is placed.
 
-## What we found
+## Results
 
 Here are the test results (mean ± standard deviation over five seeds):
 
@@ -34,13 +34,13 @@ Targeting, on the other hand, did not add anything we could measure. Against the
 
 We think there are three main reasons for this. The first is that the classes that are hardest during training are not the same ones that are hardest on the test set. The out-of-fold ranking only had a Spearman correlation of 0.57 with test difficulty, and *Pedestrians*, the hardest test class at about 52% recall, was never targeted. The second is that the targeted classes make up only about 8% of the training images, so the change is small to begin with. The third is that results move around a lot between seeds. Two augmented models trained with the same seed disagree on 350 to 453 test images, which is about as many as each one gets wrong.
 
-## What's in the repo
+## Repository Structure
 
 The main script is `run.py`. It does the out-of-fold class scoring first and then trains all four setups with every seed, and it skips runs that are already finished, so you can restart it if it gets cut off. `analyze.py` writes a quick summary (`results/summary.md`) and two overview charts. `paper_figures_tables.ipynb` makes every figure and table that appears in the paper. `kaggle_run.ipynb` is the notebook we actually used on Kaggle. All the settings (epochs, probabilities, seeds, and so on) are in `config.yaml`.
 
 The code itself lives in the `cgda/` folder. `data.py` downloads GTSRB, builds the track-aware split, and keeps the resized images in memory. `augment.py` has the augmentation pipelines and the CGDA probability rule. `train.py` handles one training run, and `class_names.py` just lists the 43 sign names.
 
-## Running it yourself
+## Reproducing the Experiments
 
 The easiest way is Kaggle, since it gives you a free GPU and you don't have to install anything. Sign in and verify your phone number, which Kaggle needs before it turns on GPU and internet access. Then go to **Create → New Notebook → File → Import Notebook → GitHub**, type `lizzie917/gtsrb-cgda-v2`, and pick `kaggle_run.ipynb`. In the settings panel on the right, set the accelerator to **GPU T4** and turn **Internet** on.
 
@@ -62,13 +62,13 @@ GTSRB (about 280 MB) downloads automatically the first time. You can also run pi
 
 To get the paper's figures and tables, open `paper_figures_tables.ipynb` (in Jupyter, Colab, or Kaggle) from the repo folder after the results are in, and run all the cells. It only needs the `results/` folder and `config.yaml`.
 
-## Where the results go
+## Output Files
 
 Everything ends up in `results/`. `folds.json` records which of the five folds each training image belongs to. `cgda_probs.json` has the out-of-fold confusion matrix, the class scores, the ten targeted classes, and E2's matched probability. Each run gets its own file in `runs/` with its training history, validation and test scores, and every test prediction.
 
 The `figures/` folder has the charts from the paper plus the same chart for every other comparison. `targeted_recall.png` shows recall on the ten targeted classes for all four setups. The `gain_vs_difficulty_*.png` files show how much each class changed between two setups, and `oof_vs_test_*.png` compares out-of-fold and test recall for the twelve most confused classes. The `tables/` folder has every table as a CSV file, plus `all_tables.md`, which puts them all on one page.
 
-## A few details
+## Implementation Details
 
 We used the GTSRB version that comes with `torchvision`, which has 26,640 training images and the official 12,630 test images across 43 classes. Each physical sign shows up as a track of about 30 nearly identical frames, so we kept whole tracks together when making the five folds. Otherwise, the same sign could end up in both training and validation. Fold 0 is used for validation (21,300 training and 5,340 validation images).
 
