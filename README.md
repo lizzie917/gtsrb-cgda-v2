@@ -36,7 +36,7 @@ We think there are three main reasons for this. The first is that the classes th
 
 ## Repository Structure
 
-The main script is `run.py`. It does the out-of-fold class scoring first and then trains all four setups with every seed, and it skips runs that are already finished, so you can restart it if it gets cut off. `analyze.py` writes a quick summary (`results/summary.md`) and two overview charts. `paper_figures_tables.ipynb` makes every figure and table that appears in the paper. `kaggle_run.ipynb` is the notebook we actually used on Kaggle. All the settings (epochs, probabilities, seeds, and so on) are in `config.yaml`.
+The main script is `run.py`. It does the out-of-fold class scoring first and then trains all four setups with every seed, and it skips runs that are already finished, so you can restart it if it gets cut off. `analyze.py` writes a quick summary (`results/summary.md`) and two overview charts. `tables_and_figures.ipynb` makes every figure and table that appears in the paper. `kaggle_run.ipynb` is the notebook we actually used on Kaggle. All the settings (epochs, probabilities, seeds, and so on) are in `config.yaml`.
 
 The code itself lives in the `cgda/` folder. `data.py` downloads GTSRB, builds the track-aware split, and keeps the resized images in memory. `augment.py` has the augmentation pipelines and the CGDA probability rule. `train.py` handles one training run, and `class_names.py` just lists the 43 sign names.
 
